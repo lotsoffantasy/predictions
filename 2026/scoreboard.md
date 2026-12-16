@@ -1,6 +1,10 @@
 # 2026 scoreboard
 
-Half PPR. **Top hits**: how many of our top players finished in the week's top group (QB 12, RB 24, WR 36, TE 12, K 12, DST 12). **Average so far**: the same count if the players we ranked were ordered by their points a game so far this season instead (last season's until they play), the simplest ranking anyone could make. **Average miss**: points between projection and score, lower is better. **Rank correlation**: 1 is a perfect order, 0 is no better than chance.
+**Half PPR.**  
+**Top hits**: how many of our top players finished in the week's top group (QB 12, RB 24, WR 36, TE 12, K 12, DST 12).  
+**Average so far**: the same count if the players we ranked were ordered by their points a game so far this season instead (last season's until they play), the simplest ranking anyone could make.  
+**Average miss**: points between projection and score, lower is better.  
+**Rank correlation**: 1 is a perfect order, 0 is no better than chance. 
 
 ## Posted before kickoff
 
