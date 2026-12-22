@@ -1,14 +1,23 @@
 # 2026 scoreboard
 
-**Half PPR.**  
-**Top hits**: how many of our top players finished in the week's top group (QB 12, RB 24, WR 36, TE 12, K 12, DST 12).  
-**Average so far**: the same count if the players we ranked were ordered by their points a game so far this season instead (last season's until they play), the simplest ranking anyone could make.  
-**Average miss**: points between projection and score, lower is better.  
-**Rank correlation**: 1 is a perfect order, 0 is no better than chance. 
+Half PPR. **Top hits**: how many of our top players finished in the week's top group (QB 12, RB 24, WR 36, TE 12, K 12, DST 12). **Average so far**: the same count if the players we ranked were ordered by their points a game so far this season instead (last season's until they play), the simplest ranking anyone could make. **Average miss**: points between projection and score, lower is better. **Rank correlation**: 1 is a perfect order, 0 is no better than chance.
 
 ## Posted before kickoff
 
-No finished week yet.
+| Position | LoF top hits | Average so far | Average miss | Scored minus projected | Rank correlation | Players | No stats |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| QB | 6 of 12 (50%) | 7 of 12 (58%) | 7.13 | +1.31 | 0.34 | 31 | 1 |
+| RB | 15 of 24 (62%) | 16 of 24 (67%) | 4.63 | +0.22 | 0.54 | 60 | 1 |
+| WR | 19 of 36 (53%) | 19 of 36 (53%) | 5.35 | +0.37 | 0.25 | 79 | 1 |
+| TE | 5 of 12 (42%) | 4 of 12 (33%) | 3.88 | +0.67 | 0.24 | 32 | 0 |
+| K | 3 of 12 (25%) | 6 of 12 (50%) | 3.73 | -1.52 | -0.09 | 31 | 1 |
+| DST | 5 of 12 (42%) | 5 of 12 (42%) | 3.93 | +0.30 | 0.45 | 32 | 0 |
+
+Week by week: LoF top hits, then average miss.
+
+| Week | QB | RB | WR | TE | K | DST |
+| --- | --- | --- | --- | --- | --- | --- |
+| [15](week-15/results.md) | 6/12, 7.1 | 15/24, 4.6 | 19/36, 5.4 | 5/12, 3.9 | 3/12, 3.7 | 5/12, 3.9 |
 
 ## Made after the fact
 
